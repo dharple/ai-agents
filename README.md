@@ -17,7 +17,7 @@ Install the agent:
 Process for composer:
 
 1. Install the agent.
-2. Copy `vendor` to `vendor-old`, e.g. `cp -a --reflink=auto vendor vendor-old`.
+2. Copy `vendor` to `vendor-old`, e.g. `cp -a vendor vendor-old`.
 3. Run `composer update --no-install`.
 4. Run `composer install --no-scripts --no-plugins`.
 5. Run `claude --agent dependency-security-auditor`.
@@ -35,7 +35,7 @@ Process for npm:
 
 1. Install the agent.
 2. Copy `node_modules` to `node_modules-old`, e.g.
-   `cp -a --reflink=auto node_modules node_modules-old`.
+   `cp -a node_modules node_modules-old`.
 3. Run `npm update --package-lock-only`.
 4. Run `npm ci --ignore-scripts`.
 5. Run `claude --agent dependency-security-auditor`.
